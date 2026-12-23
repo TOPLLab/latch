@@ -71,8 +71,8 @@
     "@types/uuid": "^11.0.0",
     "@types/ws": "^8.18.1",
     "@typescript-eslint/eslint-plugin": "^8.60.1",
-    "ava": "^8.0.1",
-    "c8": "^11.0.0",
+    "ava": "^8.6.1",
+    "c8": "^9.1.0",
     "convert-extension": "^0.3.0",
     "eslint": "^10.4.1",
     "globals": "^17.6.0",
@@ -91,5 +91,8 @@
         "src/": "dist/"
       }
     }
+  },
+  "overrides": {
+    "tar": "^8.0.2"
   }
 }
